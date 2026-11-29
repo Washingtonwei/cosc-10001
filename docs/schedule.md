@@ -74,7 +74,7 @@ Every assignment name below links to its full spec. Which AI rules apply to each
 | Wed, Oct 21 | [CS Engagement](syllabus.md#cs-engagement-experiences-3-15): 2 of 3 complete | n/a |
 | Wed, Nov 4 | [Ship-It](ship-it.md#timeline): last day to propose a project not on the menu | n/a |
 | Wed, Nov 18 | [CS Engagement](syllabus.md#cs-engagement-experiences-3-15): all 3 complete | 15% |
-| **Mon, Nov 30** | [**Build Checkpoint 2**](syllabus.md#build-checkpoints-2-10): read somebody else's code, run it or log the attempt | 5% |
+| Mon, Nov 30 | [**Build Checkpoint 2**](syllabus.md#checkpoint-2-cancelled-full-credit-for-everyone): **cancelled, full credit for everyone**, nothing to submit | 5% |
 | **Sun, Dec 6** | [**Ship-It Project**](ship-it.md): artifact, `README.md`, `AI-NOTES.md` | 20% |
 | Wed, Dec 9 | [Ship-It demo](ship-it.md#what-you-turn-in) (in class) | *(included above)* |
 | **Mon, Dec 14** | [**Four-Year CS Development Plan**](syllabus.md#final-project-four-year-cs-development-plan-15): one to two pages, written | 15% |

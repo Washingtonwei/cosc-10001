@@ -142,7 +142,7 @@ One standing invitation: **the ✏️ pencil at the top of every page on this si
 
 *Assesses SLO 2, SLO 3.*
 
-Two small hands-on builds, 5% each. These are not essays: you build something or take something apart, write down honestly how it went, and hand it in. Both are **🟢 Green**: use an AI agent as much as you like. That's the point.
+Two checkpoints, 5% each. These are not essays: you build something, write down honestly how it went, and hand it in. **🟢 Green**: use an AI agent as much as you like. That's the point.
 
 #### Checkpoint 1: Karel
 
@@ -157,28 +157,9 @@ Everything you build in the Karel weeks, handed in as one repository. You've alr
 
 Graded by cloning your repository and running it. Most of the points are simply *it runs*.
 
-#### Checkpoint 2: Read somebody else's code
+#### Checkpoint 2: cancelled, full credit for everyone
 
-Every job you'll ever have starts the same way: somebody hands you a codebase you didn't write and you have to find your way around it. Nobody teaches this. You're going to do it once, now, on purpose.
-
-Pick a real open-source project from the approved list (or propose your own, ask me first), clone it, and get to know it. **Use your agent.** Asking *"walk me through how this project is organized"* is the single thing coding agents are genuinely, reliably excellent at, which is worth seeing for yourself two weeks after watching one fail.
-
-**Submit one Markdown file:**
-
-| | |
-|---|---|
-| **Which project, and why that one** | A sentence. Pick something you actually use or are curious about |
-| **How it's organized** | Five bullets, in your own words, not your agent's. Where does execution start? What are the main pieces? Where would you go to change one thing? |
-| **Proof you ran it, or proof you tried** | See below |
-| **AI Use Statement** | Which agent, what you asked, what it got wrong |
-
-**About that third one.** Ideally you get it running and paste in a screenshot. But real software often refuses to run on a real laptop, and **that is not you failing, that is the assignment.** If it won't start, submit your attempt log instead: what you were trying to do, **what you tried in order** (including what your agent suggested), what happened each time with the **exact error text**, and what you think the actual blocker is.
-
-> **A well-documented failure earns full credit.** Not partial credit, not a consolation prize: **full credit.** A student who fights a broken build for an hour and writes down precisely what happened has learned more, and shown me more, than a student whose project started on the first try. That format is the same one in *How to Ask for Help* further down this page, because it is the same skill, and it is the one that will make senior engineers glad to help you for the rest of your career.
->
-> The only way to lose points here is to submit nothing and say it didn't work.
-
-Budget about an hour. If you're past two, stop and post your log: that is exactly what it's for.
+Checkpoint 2 is cancelled this semester, and **every student receives the full 5%**. There is nothing to submit. Spend the time on your Ship-It project instead.
 
 ---
 
@@ -316,7 +297,7 @@ Final course grades are rounded up to the next whole number.
 
 | | Meaning | Where |
 |---|---|---|
-| 🟢 **Green** | Use AI freely | Ship-It project, both Build Checkpoints, résumé drafting, studying |
+| 🟢 **Green** | Use AI freely | Ship-It project, Build Checkpoint 1, résumé drafting, studying |
 | 🟡 **Yellow** | Use AI for outlining, feedback, and proofreading, but the ideas and words must be yours | Event reflections, peer mentor reflection, four-year plan |
 | 🔴 **Red** | No AI | In-class writing |
 

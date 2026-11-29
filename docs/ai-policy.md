@@ -77,7 +77,7 @@ Every assignment carries a color.
 Use whatever you want, however you want. Still disclose.
 
 - **Ship-It project**, where the whole point is to use an agent
-- **Both Build Checkpoints**
+- **Build Checkpoint 1**
 - Résumé drafting, studying, debugging your setup, preparing questions for a mentor or guest
 
 ### 🟡 Yellow: assistance yes, authorship no
@@ -104,7 +104,6 @@ This isn't because AI would do it badly. It's because you need to know what your
 |---|---|---|
 | In-class writing | 🔴 Red | Written in the room, unaided |
 | **Build Checkpoint 1: Karel** | 🟢 **Green** | Required. `NOTES.md` records what the agent got wrong |
-| **Build Checkpoint 2: read a codebase** | 🟢 **Green** | Required. Explaining unfamiliar code is what agents are best at; the five bullets still have to be in your words |
 | CS Engagement reflections | 🟡 Yellow | The required specifics can't be faked anyway |
 | Peer Mentor reflection | 🟡 Yellow | n/a |
 | Professional Foundations: résumé | 🟢 Green | Drafting with AI is industry-standard |

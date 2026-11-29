@@ -1,6 +1,6 @@
 # Professional Foundations, Step by Step
 
-**Due Wed, Sep 30 · 10% of your grade.** Five small things that together make you findable as a computer scientist. None of them is hard, and two of them you may have finished in the Git session without noticing.
+**Due Wed, Dec 2, 11:59 PM · 10% of your grade.** Five small things that together make you findable as a computer scientist. None of them is hard, and two of them you may have finished in the Git session without noticing.
 
 Do them in order: each one uses something from the one before. Budget about three hours in total, most of it on the résumé.
 
@@ -171,11 +171,9 @@ Before you save the PDF, check three things: every link works, your name matches
 
 ## How to submit
 
-**Email it to your peer mentor by Wed, Sep 30.** One email, with the résumé attached and everything else pasted in. Don't have your mentor's email address? Ask your pod or ask in Slack.
+**Upload it to TCU Online by Wed, Dec 2, 11:59 PM.** Attach your résumé, and paste the links below into the submission's comment box.
 
-**Subject:** `Professional Foundations: Firstname Lastname`
-
-**Body**, copy this and fill it in:
+**Links**, copy this and fill it in:
 
 ```
 Student Pack: approved (or: pending since Sep __)
@@ -185,6 +183,6 @@ LinkedIn: https://www.linkedin.com/in/YOUR-CUSTOM-URL
 Résumé: attached
 ```
 
-**Last check before you send:** open every link in a private browser window, where you're not signed in. That's how your mentor will see them, and it catches the most common mistake, a repository that's still private.
+**Last check before you send:** open every link in a private browser window, where you're not signed in. That's how I'll see them, and it catches the most common mistake, a repository that's still private.
 
 Stuck on any step? Ask in Slack or ask your peer mentor. The fastest way to get help is to say which step, what you tried, and what happened.

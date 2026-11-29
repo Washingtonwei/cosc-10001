@@ -55,7 +55,7 @@ Each session here closes with ten minutes of *"now do it with your agent"*, a sm
 | Week | Date | Session | Before class | Due & announcements |
 |---|---|---|---|---|
 | 14 | Wed, Nov 25 | **No class. Thanksgiving** | | |
-| 15 | Wed, Dec 2 | 🎤 **Careers, Internships & Résumés.** TCU Career Center plus an alum, then a working session on your Four-Year Plan | | Placed here because internship applications open over winter break. See also **[Opportunities](opportunities.md)**<br>📌 [**Ship-It**](ship-it.md#what-you-turn-in) **due Sun, Dec 6, 11:59 PM** |
+| 15 | Wed, Dec 2 | 🎤 **Careers, Internships & Résumés.** TCU Career Center plus an alum, then a working session on your Four-Year Plan | | Placed here because internship applications open over winter break. See also **[Opportunities](opportunities.md)**<br>📌 [**Professional Foundations**](professional-foundations.md#how-to-submit) **due 11:59 PM**, uploaded to TCU Online<br>📌 [**Ship-It**](ship-it.md#what-you-turn-in) **due Sun, Dec 6, 11:59 PM** |
 | 16 | Wed, Dec 9 | 🚀 **Ship-It Demo Day.** Last class. Science fair, two rotations: everyone demos, nobody presents to thirty people | Your project, running. [What the demo has to cover](ship-it.md#what-you-turn-in) | Demo in class |
 | | Mon, Dec 14 | **No class meeting.** Nothing to show up for | | 📌 [**Four-Year CS Development Plan**](syllabus.md#final-project-four-year-cs-development-plan-15) **due 11:59 PM:** one to two pages, uploaded to TCU Online |
 
@@ -67,7 +67,6 @@ Every assignment name below links to its full spec. Which AI rules apply to each
 
 | Due | Assignment | Weight |
 |---|---|---|
-| Wed, Sep 30 | [Professional Foundations](professional-foundations.md): Pack, GitHub, LinkedIn, résumé, repo, profile README | 10% |
 | Wed, Sep 30 | [CS Engagement](syllabus.md#cs-engagement-experiences-3-15): 1 of 3 complete | n/a |
 | Wed, Oct 7 | [**Build Checkpoint 1**](syllabus.md#build-checkpoints-2-10): Karel repository, your own world, `NOTES.md` | 5% |
 | Wed, Oct 21 | [Peer Mentor Meeting](syllabus.md#peer-mentor-meeting-10) + 250-word reflection | 10% |
@@ -75,6 +74,7 @@ Every assignment name below links to its full spec. Which AI rules apply to each
 | Wed, Nov 4 | [Ship-It](ship-it.md#timeline): last day to propose a project not on the menu | n/a |
 | Wed, Nov 18 | [CS Engagement](syllabus.md#cs-engagement-experiences-3-15): all 3 complete | 15% |
 | Mon, Nov 30 | [**Build Checkpoint 2**](syllabus.md#checkpoint-2-cancelled-full-credit-for-everyone): **cancelled, full credit for everyone**, nothing to submit | 5% |
+| **Wed, Dec 2** | [**Professional Foundations**](professional-foundations.md#how-to-submit): Pack, GitHub, LinkedIn, résumé, repo, profile README, uploaded to TCU Online | 10% |
 | **Sun, Dec 6** | [**Ship-It Project**](ship-it.md): artifact, `README.md`, `AI-NOTES.md` | 20% |
 | Wed, Dec 9 | [Ship-It demo](ship-it.md#what-you-turn-in) (in class) | *(included above)* |
 | **Mon, Dec 14** | [**Four-Year CS Development Plan**](syllabus.md#final-project-four-year-cs-development-plan-15): one to two pages, written | 15% |

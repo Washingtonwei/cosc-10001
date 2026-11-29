@@ -75,7 +75,7 @@ Every assignment name below links to its full spec. Which AI rules apply to each
 | Wed, Nov 18 | [CS Engagement](syllabus.md#cs-engagement-experiences-3-15): all 3 complete | 15% |
 | Mon, Nov 30 | [**Build Checkpoint 2**](syllabus.md#checkpoint-2-cancelled-full-credit-for-everyone): **cancelled, full credit for everyone**, nothing to submit | 5% |
 | **Wed, Dec 2** | [**Professional Foundations**](professional-foundations.md#how-to-submit): Pack, GitHub, LinkedIn, résumé, repo, profile README, uploaded to TCU Online | 10% |
-| **Sun, Dec 6** | [**Ship-It Project**](ship-it.md): artifact, `README.md`, `AI-NOTES.md` | 20% |
+| **Sun, Dec 6** | [**Ship-It Project**](ship-it.md#what-you-turn-in): artifact, `README.md`, `AI-NOTES.md`, repository link on TCU Online | 20% |
 | Wed, Dec 9 | [Ship-It demo](ship-it.md#what-you-turn-in) (in class) | *(included above)* |
 | **Mon, Dec 14** | [**Four-Year CS Development Plan**](syllabus.md#final-project-four-year-cs-development-plan-15): one to two pages, written | 15% |
 | Your assigned week, Sep 23 – Nov 18 | *This Week in CS*: one slide, 90 seconds | *(participation)* |

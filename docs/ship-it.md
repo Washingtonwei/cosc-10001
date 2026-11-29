@@ -42,7 +42,7 @@ Pick one, or propose your own (email me by **Wed, Nov 4** for approval).
 
 ## What you turn in
 
-Everything goes in **one public GitHub repository**. You can reuse the repo from Professional Foundations.
+Everything goes in **one public GitHub repository**. You can reuse the repo from Professional Foundations. **To submit, paste the repository link on TCU Online by Sun, Dec 6, 11:59 PM.** Open it in a private browser window first: if you can't see it signed out, neither can I.
 
 ```text
 your-project/
@@ -139,7 +139,7 @@ How would you prompt or work differently on the next project?
 | **Wed, Sep 30** | Pick your project. Tell your pod what you chose |
 | **Wed, Nov 4** | Deadline to propose a project not on the menu · your mentor checks in with your pod: show them your repo, even if it's broken |
 | **Wed, Nov 18** | Second mentor check-in: **it should run by now**, even if it's ugly |
-| **Sun, Dec 6** | **Everything due**: code, README, AI-NOTES pushed |
+| **Sun, Dec 6** | **Everything due**: code, README, AI-NOTES pushed, and the repository link on TCU Online |
 | **Wed, Dec 9** | Demo Day, the last class |
 
 **Do not start this in November.** Eleven weeks is generous; two days is not. The students who enjoy this project are the ones who started a small version in September and improved it.

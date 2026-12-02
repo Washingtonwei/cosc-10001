@@ -47,6 +47,12 @@
 
   .prompt { background:#fff; border-left:10px solid var(--purple); padding:34px 44px; font-size:2.1rem; max-width:1100px; line-height:1.35; }
   .steps { font-size:1.4rem; margin-top:1.6rem; line-height:1.7; }
+  .ideas { display:grid; grid-template-columns:1fr 1fr; gap:1.4vh 1.4vw; width:min(1220px, 96vw); }
+  .ideas div { background:#fff; border-radius:10px; padding:1.4vh 1.2vw; font-size:2.05vh; line-height:1.4; }
+  .ideas h3 { margin:0 0 .6vh; color:var(--purple); font-size:2.5vh; }
+  .ideas ul { margin:0; padding-left:1.2em; }
+  .screen:has(.ideas) h1 { font-size:2.1rem; margin-bottom:.3rem; }
+  .screen:has(.ideas) .sub { margin-bottom:1vh; font-size:1.15rem; }
   .dates { font-size:1.6rem; line-height:1.9; background:#fff; padding:26px 44px; border-radius:10px; }
 </style>
 </head>
@@ -141,16 +147,51 @@
   <div class="prompt" style="font-size:1.35rem; margin-top:1.4rem">"Hi ___, I'm a CS student at TCU interested in ___. I noticed you work at ___. I'd love to hear how you got started, and any advice for someone following a similar path. Thank you!"<br><span style="color:#666; font-size:1.1rem">Curiosity first. Ask about internships after there's a relationship.</span></div>
 </section>
 
-<!-- 7 · FOUR-YEAR PLAN PROMPT -->
+<!-- 7 · FOUR-YEAR PLAN IDEAS -->
+<section class="screen">
+  <h1>What could your next three years hold?</h1>
+  <p class="sub">All of these are open to first-years. Pick one and make it real.</p>
+  <div class="ideas">
+    <div><h3>🐸 At TCU</h3><ul>
+      <li>Run for a <b>Computer Science Society</b> officer seat (spring elections)</li>
+      <li>Build something at <b>the TCU hackathon</b> this spring</li>
+      <li>Talk to board members at the <b>Advisory Board meeting</b>, late October</li>
+      <li>Find a recruiter at the <b>Engineering &amp; Technology Career Fair</b>, mid-September</li>
+      <li>Pitch at <b>Values and Ventures</b> (any major, any year; closes late January)</li>
+      <li>Win a <b>SERC research grant</b>, up to $1,500, with a professor</li>
+      <li>Serve in the <b>SGA House</b>; vacancies open during the year</li>
+      <li>Become a <b>peer mentor</b> for the Class of 2031, or a tutor or course assistant</li>
+      <li><b>Study abroad</b>: ask your advisor which semester has room</li>
+    </ul></div>
+    <div><h3>🌎 Beyond campus</h3><ul>
+      <li>A Dallas hackathon: <b>WEHack</b> this spring, <b>HackUTD</b> next November</li>
+      <li>A <b>first-year internship program</b> from the zapplyjobs list</li>
+      <li>A paid summer research program (<b>NSF REU</b>), the summer after sophomore year</li>
+      <li>A national conference: <b>Grace Hopper, SHPE, NSBE</b>. Student rates sell out</li>
+    </ul></div>
+    <div><h3>🛠️ Skills</h3><ul>
+      <li>Learn <b>data structures</b> early, on your own: every internship interview tests them</li>
+      <li><b>Ship one project a semester</b>: a website, something with SQL</li>
+      <li>Get a first <b>open-source pull request</b> merged</li>
+      <li>Take <b>YC Startup School</b>, free, an hour or two a week</li>
+    </ul></div>
+    <div><h3>🤝 People</h3><ul>
+      <li>Message <b>three alumni</b> from the TCU CS LinkedIn group by spring</li>
+      <li>Join <b>ACM, Women in Computer Science, or SHPE</b>, and keep showing up</li>
+      <li>International students: talk to <b>TCU Global about CPT</b> before you apply</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- 8 · FOUR-YEAR PLAN PROMPT -->
 <section class="screen">
   <h1>Four-Year Plan: start it now</h1>
   <div class="prompt">Name <b>one thing you want to be true about you by the end of sophomore year</b>, and the <b>first concrete step</b> toward it.</div>
   <div class="steps">✍️ 3 min silent writing &nbsp;·&nbsp; 🗣️ 5 min sharing in your pod &nbsp;·&nbsp; 🙋 2 min volunteers</div>
-  <p class="sub" style="margin-top:1.4rem">"I'll apply for internships" is not a step. <i>Which</i> one, and what do you do <i>this month</i>?</p>
-  <p class="sub" style="margin-top:.4rem; color:var(--ink)"><b>Ideas:</b> the TCU hackathon this spring · run for a CSS officer seat · the advisory board meeting next October · the career fair next September · a peer mentor for the Class of 2031</p>
+  <p class="sub" style="margin-top:1.4rem">"I'll apply for internships" is not a step. <i>Which</i> one, and what do you do <i>this month</i>?<br>More on the <b>Opportunities</b> page of the course site.</p>
 </section>
 
-<!-- 8 · CLOSE -->
+<!-- 9 · CLOSE -->
 <section class="screen">
   <h1>What's left</h1>
   <div class="dates">

@@ -86,6 +86,26 @@ If the internship you want is unpaid or barely paid, ask the Career Center about
 
 ---
 
+## Certificates and free courses
+
+The students who land internships almost always learned a little extra on their own. You don't need permission, and most of it is free.
+
+**Free courses.** Pick one and finish it:
+
+- [freeCodeCamp](https://www.freecodecamp.org): web development, JavaScript, Python, and more, with free certifications at the end.
+- [DeepLearning.AI short courses](https://www.deeplearning.ai/short-courses/): an hour or two each, on AI agents, prompting, and building with AI.
+- [Harvard CS50](https://cs50.harvard.edu/x/) and [MIT OpenCourseWare](https://ocw.mit.edu): real university courses, free.
+- [Coursera](https://www.coursera.org): the first module of most courses is free, and its financial aid can open the whole course at no cost.
+
+**Certificates.** A certificate is an exam that proves a skill to an employer, and it goes under its own *Certifications* heading on your résumé and LinkedIn. **The exams cost money; the studying doesn't.** Study with free material first, and ask about student discounts before you pay.
+
+- **Cybersecurity:** [CompTIA Security+](https://www.comptia.org/certifications/security) is the standard entry-level security certificate, and defense employers in DFW often ask for it. [Network+](https://www.comptia.org/certifications/network) comes first if networking is new to you. [ISC2 Certified in Cybersecurity](https://www.isc2.org/certifications/cc) is another entry-level option, and the [Google Cybersecurity Certificate](https://www.coursera.org/professional-certificates/google-cybersecurity) runs on Coursera.
+- **Cloud and AI:** Amazon's [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) and [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) are both foundational, so no experience is needed. Prepare for free with [AWS Educate](https://aws.amazon.com/education/awseducate/) and [AWS Skill Builder](https://skillbuilder.aws).
+
+**When to act:** winter break and summer, when you have time nobody else has claimed. A good first goal is one free course this break. Finish it and add it to LinkedIn.
+
+---
+
 ## Teaching somebody else
 
 The fastest way to find out whether you understand something.

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers, Internships & Résumés · COSC 10001</title>
+<style>
+  :root { --purple:#4d1979; --ink:#1d1d1f; --muted:#666; --bad:#c62828; --good:#2e7d32; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; background:#f4f2f7; color:var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .screen { display:none; min-height:100vh; padding:3vh 4vw; }
+  .screen.on { display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  h1 { color:var(--purple); font-size:2.6rem; margin:0 0 1rem; text-align:center; }
+  .sub { color:var(--muted); font-size:1.3rem; text-align:center; margin:0 0 1.5rem; }
+  .nav { position:fixed; bottom:10px; right:16px; color:#999; font-size:.85rem; }
+
+  /* Résumé paper */
+  .paper { background:#fff; width:min(860px, 92vw); padding:2.4vh 46px; box-shadow:0 4px 24px rgba(0,0,0,.12);
+    font-family: Georgia, "Times New Roman", serif; font-size:2.15vh; line-height:1.3; }
+  .paper p { margin:.4vh 0; }
+  .paper h2 { font-family:inherit; font-size:1.9vh; letter-spacing:.08em; text-transform:uppercase;
+    border-bottom:1px solid #999; margin:1.3vh 0 .5vh; padding-bottom:2px; }
+  .paper ul { margin:.3vh 0; padding-left:22px; }
+  .screen:has(.paper) { padding-top:1.5vh; padding-bottom:1.5vh; }
+  .screen:has(.paper) h1 { font-size:2rem; margin-bottom:.2rem; }
+  .screen:has(.paper) .sub { margin-bottom:.8rem; font-size:1.15rem; }
+  .paper .row { display:flex; justify-content:space-between; gap:1rem; }
+  .paper .name { text-align:center; font-size:3.6vh; font-weight:bold; margin:0; }
+  .paper .contact { text-align:center; font-size:1.9vh; margin:4px 0 0; }
+  .before .name { font-family:"Brush Script MT", cursive; font-size:4.6vh; color:#b0005a; }
+  .note { font-family:-apple-system, "Segoe UI", sans-serif; color:var(--good); font-style:italic; }
+  .tag { display:inline-block; font-family:-apple-system,"Segoe UI",sans-serif; font-size:.8rem; font-weight:bold;
+    color:#fff; background:var(--bad); border-radius:10px; padding:0 7px; margin-left:6px; vertical-align:middle; visibility:hidden; }
+  body.reveal .tag { visibility:visible; }
+
+  /* Timeline */
+  .tl { width:min(1100px, 94vw); }
+  .months { display:grid; grid-template-columns:repeat(13, 1fr); font-size:1rem; color:var(--muted); text-align:center; }
+  .bar { position:relative; height:58px; margin:10px 0; }
+  .bar span { position:absolute; top:0; bottom:0; border-radius:8px; color:#fff; font-size:1.05rem; font-weight:600;
+    display:flex; align-items:center; padding:0 14px; white-space:nowrap; }
+  .here { position:absolute; top:-8px; bottom:-8px; width:4px; background:var(--bad); }
+  .here b { position:absolute; top:-30px; left:-40px; width:120px; text-align:center; color:var(--bad); }
+  .tlwrap { position:relative; padding-top:30px; }
+  .bigline { font-size:1.5rem; text-align:center; max-width:1000px; margin-top:1.8rem; }
+
+  .prompt { background:#fff; border-left:10px solid var(--purple); padding:34px 44px; font-size:2.1rem; max-width:1100px; line-height:1.35; }
+  .steps { font-size:1.4rem; margin-top:1.6rem; line-height:1.7; }
+  .dates { font-size:1.6rem; line-height:1.9; background:#fff; padding:26px 44px; border-radius:10px; }
+</style>
+</head>
+<body>
+
+<!-- 2 · THE FIVE MISTAKES -->
+<section class="screen on">
+  <h1>The five mistakes on almost every first résumé</h1>
+  <div class="dates" style="font-size:1.45rem">
+    <b>1. Skills you can't back up.</b> If an agent added it and you've never used it, delete it. They'll ask about the first one.<br>
+    <b>2. Projects that don't say what you built.</b> Verb first, what it does, and a link.<br>
+    <b>3. Duties instead of actions.</b> Not "responsible for." Say what you did.<br>
+    <b>4. Wasted space.</b> No objective, no references line, no middle school. One page, one column.<br>
+    <b>5. A broken first impression.</b> A silly email, a typo in "Christian," a GitHub link that's private.
+  </div>
+  <p class="sub" style="margin-top:1.6rem">The <b>TCU Career Center</b> (careers.tcu.edu) reviews résumés for free. Their emails are not spam: open them.</p>
+</section>
+
+<!-- 3 · AFTER -->
+<section class="screen">
+  <h1>What a good first résumé looks like</h1>
+  <p class="sub">Nothing fancy, nothing invented. It just says what's true, clearly.</p>
+  <div class="paper">
+    <p class="name">Jordan Avery</p>
+    <p class="contact">jordan.avery@example.com · (555) 010-0199 · Fort Worth, TX<br>linkedin.com/in/jordan-avery-tcu · github.com/jordan-avery-cs</p>
+
+    <h2>Education</h2>
+    <div class="row"><b>Texas Christian University</b><span>Fort Worth, TX</span></div>
+    <div class="row"><span>B.S. in Computer Science</span><span>Expected May 2030</span></div>
+    <div>Relevant coursework: Intro to Programming, The Computer Science Experience</div>
+
+    <h2>Projects</h2>
+    <div class="row"><b>Karel the Robot</b> <span>Java, Git · github.com/jordan-avery-cs/karel-starter</span></div>
+    <ul>
+      <li>Designed a Java program top-down, breaking one problem into small methods built from four basic commands</li>
+      <li>Built a custom world for it and published the code on GitHub with Git</li>
+      <li>Fixed a bug with GitHub Copilot, then reviewed and tested its change before committing</li>
+    </ul>
+    <p class="note" style="margin:.6vh 0 0">← Your Ship-It project goes here on Sunday.</p>
+
+    <h2>Experience</h2>
+    <div class="row"><b>Cashier, Main Street Burgers</b><span>Jun 2025 – Present</span></div>
+    <ul><li>Handled orders and payments during weekend rushes</li><li>Trained two new hires on the register</li></ul>
+
+    <h2>Skills</h2>
+    <p>Java, Git, GitHub, IntelliJ IDEA, GitHub Copilot CLI</p>
+
+    <h2>Activities</h2>
+    <p>Computer Science Society, member</p>
+  </div>
+</section>
+
+<!-- 4 · TIMELINE -->
+<section class="screen">
+  <h1>When internships actually happen</h1>
+  <p class="sub">For <b>Summer 2027</b>, which is yours.</p>
+  <div class="tl">
+    <div class="months"><div>Aug</div><div>Sep</div><div>Oct</div><div>Nov</div><div>Dec</div><div>Jan</div><div>Feb</div><div>Mar</div><div>Apr</div><div>May</div><div>Jun</div><div>Jul</div><div>Aug</div></div>
+    <div class="tlwrap">
+      <div class="here" style="left:calc(100%/13*4.25)"><b>Today</b></div>
+      <div class="bar"><span style="left:0; width:calc(100%/13*3); background:#7b5aa6">Big companies open</span></div>
+      <div class="bar"><span style="left:calc(100%/13*2); width:calc(100%/13*4); background:var(--purple)">Most applications</span></div>
+      <div class="bar"><span style="left:calc(100%/13*5); width:calc(100%/13*4); background:#a07cc5">Smaller companies, startups, research</span></div>
+      <div class="bar"><span style="left:calc(100%/13*9.5); width:calc(100%/13*3.5); background:var(--good)">The summer itself</span></div>
+    </div>
+  </div>
+  <p class="bigline">Most first-years think you apply in April. <b>By April, most of the big ones have closed.</b><br>
+  That's why we're doing this in December, not April.</p>
+</section>
+
+<!-- 5 · TCU -->
+<section class="screen">
+  <h1>Where TCU CS students actually intern</h1>
+  <div class="dates" style="font-size:1.45rem">
+    🏢 <b>Lockheed Martin · Alcon · Fidelity · Capital One · Mouser</b>, and more across DFW<br>
+    🤝 <b>Engineering &amp; Technology Career Fair</b>, every mid-September, on campus. Register in Handshake<br>
+    📋 <b>github.com/SimplifyJobs/Summer2027-Internships</b><br>
+    🌱 <b>github.com/zapplyjobs/underclassmen-internships</b>: just for first-years and sophomores
+  </div>
+</section>
+
+<!-- 6 · NETWORK -->
+<section class="screen">
+  <h1>Your network is already here</h1>
+  <div class="dates" style="font-size:1.4rem">
+    🎤 <b>Advisory Board meeting</b>, usually the last Friday of October: ask-me-anything,<br>
+    then 30 minutes with leaders from Alcon, Lockheed, Amazon, Google, Mouser…<br>
+    Mostly juniors and seniors go. <b>A sophomore who shows up gets remembered.</b><br>
+    🔗 <b>TCU Computer Science Alumni and Students Network</b> on LinkedIn. Join it today<br>
+    👋 Connect with your peer mentor today
+  </div>
+  <div class="prompt" style="font-size:1.35rem; margin-top:1.4rem">"Hi ___, I'm a CS student at TCU interested in ___. I noticed you work at ___. I'd love to hear how you got started, and any advice for someone following a similar path. Thank you!"<br><span style="color:#666; font-size:1.1rem">Curiosity first. Ask about internships after there's a relationship.</span></div>
+</section>
+
+<!-- 7 · FOUR-YEAR PLAN PROMPT -->
+<section class="screen">
+  <h1>Four-Year Plan: start it now</h1>
+  <div class="prompt">Name <b>one thing you want to be true about you by the end of sophomore year</b>, and the <b>first concrete step</b> toward it.</div>
+  <div class="steps">✍️ 3 min silent writing &nbsp;·&nbsp; 🗣️ 5 min sharing in your pod &nbsp;·&nbsp; 🙋 2 min volunteers</div>
+  <p class="sub" style="margin-top:1.4rem">"I'll apply for internships" is not a step. <i>Which</i> one, and what do you do <i>this month</i>?</p>
+  <p class="sub" style="margin-top:.4rem; color:var(--ink)"><b>Ideas:</b> the TCU hackathon this spring · run for a CSS officer seat · the advisory board meeting next October · the career fair next September · a peer mentor for the Class of 2031</p>
+</section>
+
+<!-- 8 · CLOSE -->
+<section class="screen">
+  <h1>What's left</h1>
+  <div class="dates">
+    📌 <b>Wed, Dec 2, 11:59 PM:</b> Professional Foundations on TCU Online<br>
+    📌 <b>Sun, Dec 6, 11:59 PM:</b> Ship-It repo link on TCU Online<br>
+    🚀 <b>Wed, Dec 9:</b> Demo Day. Needs the internet? Bring a screen recording too<br>
+    📝 <b>Mon, Dec 14, 11:59 PM:</b> Four-Year Plan on TCU Online
+  </div>
+</section>
+
+<div class="nav">← → or click to move · F fullscreen</div>
+<script>
+  const s = [...document.querySelectorAll('.screen')]; let i = 0;
+  const show = n => { i = Math.max(0, Math.min(s.length - 1, n)); s.forEach((e, k) => e.classList.toggle('on', k === i)); };
+  document.addEventListener('keydown', e => {
+    if (['ArrowRight','PageDown',' '].includes(e.key)) show(i + 1);
+    if (['ArrowLeft','PageUp'].includes(e.key)) show(i - 1);
+    if (e.key === 'f' || e.key === 'F') document.documentElement.requestFullscreen?.();
+  });
+  document.addEventListener('click', () => show(i + 1));
+</script>
+</body>
+</html>

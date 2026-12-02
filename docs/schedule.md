@@ -55,7 +55,7 @@ Each session here closes with ten minutes of *"now do it with your agent"*, a sm
 | Week | Date | Session | Before class | Due & announcements |
 |---|---|---|---|---|
 | 14 | Wed, Nov 25 | **No class. Thanksgiving** | | |
-| 15 | Wed, Dec 2 | 🎤 **Careers, Internships & Résumés.** TCU Career Center plus an alum, then a working session on your Four-Year Plan | | Placed here because internship applications open over winter break. See also **[Opportunities](opportunities.md)**<br>📌 [**Professional Foundations**](professional-foundations.md#how-to-submit) **due 11:59 PM**, uploaded to TCU Online<br>📌 [**Ship-It**](ship-it.md#what-you-turn-in) **due Sun, Dec 6, 11:59 PM** |
+| 15 | Wed, Dec 2 | 💼 **Careers, Internships & Résumés.** We fix résumés together, live, the day yours is due, then a working session on your Four-Year Plan. Bring your laptop and your résumé | | Placed here because internship applications open over winter break. See also **[Opportunities](opportunities.md)**<br>📌 [**Professional Foundations**](professional-foundations.md#how-to-submit) **due 11:59 PM**, uploaded to TCU Online<br>📌 [**Ship-It**](ship-it.md#what-you-turn-in) **due Sun, Dec 6, 11:59 PM** |
 | 16 | Wed, Dec 9 | 🚀 **Ship-It Demo Day.** Last class. Science fair, two rotations: everyone demos, nobody presents to thirty people | Your project, running. [What the demo has to cover](ship-it.md#what-you-turn-in) | Demo in class |
 | | Mon, Dec 14 | **No class meeting.** Nothing to show up for | | 📌 [**Four-Year CS Development Plan**](syllabus.md#final-project-four-year-cs-development-plan-15) **due 11:59 PM:** one to two pages, uploaded to TCU Online |
 

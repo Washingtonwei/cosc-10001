@@ -257,7 +257,7 @@ Say what it is, why that one, and what you'd have to do in the next year to be a
 
 **[Opportunities](opportunities.md) is the menu**, with what exists and, more importantly, when you have to act on it. You are not expected to have known any of this already.
 
-**Research is one item on that list, not the expectation.** Most computer scientists never work in a lab, and a plan built around an internship and two hackathons is exactly as good as one built around a research group. If you do go the faculty route, the Faculty Research Lightning Talks session gives you five to choose from, and the question you would ask them is your specific.
+**Research is one item on that list, not the expectation.** Most computer scientists never work in a lab, and a plan built around an internship and two hackathons is exactly as good as one built around a research group. If you do go the faculty route, pick one TCU professor whose work interests you, and the question you would ask them is your specific.
 
 **Evaluated on:** clarity and organization · intentionality and feasibility · depth of reflection · professional quality of the writing.
 
